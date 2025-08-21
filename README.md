@@ -1,12 +1,43 @@
-# React + Vite
+🚀 Sorting Visualizer
+An interactive Sorting Algorithm Visualizer built with React + Tailwind CSS.
+It demonstrates popular sorting algorithms with real-time animations and user controls.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🔥 Features:
+1)📊 Visualizes Bubble Sort, Selection Sort, Insertion Sort, Merge Sort, Quick Sort, and Heap Sort
 
-Currently, two official plugins are available:
+2)🎛️ User controls:
+Play / Pause / Reset
+Speed Slider (control animation speed)
+Algorithm Selection Dropdown
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+3)🎨 Responsive UI with clean design
 
-## Expanding the ESLint configuration
+4)🚀 Deployable instantly (Vercel ready)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🛠️ Tech Stack
+Frontend: React (Vite)
+Styling: Tailwind CSS
+Deployment: Vercel
+
+📷 Demo
+
+🔗https://sorting-visualizer-nine-sandy.vercel.app/
+
+📚 Algorithms Implemented
+1)Bubble Sort
+2)Selection Sort
+3)Insertion Sort
+4)Merge Sort
+5)Quick Sort
+6)Heap Sort
+
+📌 Future Improvements
+Step-by-step sorting mode
+Dark/Light theme toggle
+Export array states as JSON
+
+👨‍💻 Author
+Sahil Khilar
+💼 Full Stack Developer | React | Java | Python
+https://www.linkedin.com/in/sahilkhilar
+ 
