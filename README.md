@@ -32,8 +32,8 @@ Deployment: Vercel
 6)Heap Sort
 
 📌 Future Improvements
-Step-by-step sorting mode
-Dark/Light theme toggle
+Step-by-step sorting mode,
+Dark/Light theme toggle,
 Export array states as JSON
 
 👨‍💻 Author
